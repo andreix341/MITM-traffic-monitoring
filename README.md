@@ -1,4 +1,4 @@
-# 👁 RouterEye
+# RouterEye
 
 > **Real-time LAN traffic monitor with ARP MITM engine**  
 > Built with Scapy + Rich · Python 3.10+ · Linux only
@@ -7,16 +7,6 @@
 [![Platform](https://img.shields.io/badge/platform-Linux-brightgreen)]()
 [![License](https://img.shields.io/badge/license-MIT-orange)]()
 [![Ethics](https://img.shields.io/badge/use-authorised%20networks%20only-red)]()
-
----
-
-## ⚠ Legal & Ethical Warning
-
-> **ARP spoofing on networks you do not own or have explicit written permission
-> to test is ILLEGAL** under the CFAA (US), Computer Misuse Act (UK), and
-> equivalent laws worldwide. RouterEye is provided **for educational purposes
-> and authorised penetration testing only**. The author assumes zero
-> responsibility for misuse.
 
 ---
 
