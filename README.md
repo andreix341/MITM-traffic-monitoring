@@ -16,26 +16,6 @@ RouterEye positions your Linux machine as a transparent **Man-in-the-Middle**
 between every device on your LAN and the router, then displays all intercepted
 traffic in a live, colour-coded terminal dashboard.
 
-```
-┌──────────────────────────────────────────────────────────────────────────────┐
-│  👁  RouterEye  –  Live Network Monitor          ⚠ MITM Active              │
-├──────────────────────────────────────────────────────────────────────────────┤
-│  Iface: eth0  │  Own: 192.168.1.5  │  GW: 192.168.1.1  │  Targets: 8       │
-├──────────────────────────────────────────────────────────────────────────────┤
-│  📡 Discovered Devices          │  🔥 Top Talkers                           │
-│  192.168.1.10  Samsung TV        │  #1  192.168.1.22   1.2 MB  88.4%       │
-│  192.168.1.22  iPhone 15         │  #2  192.168.1.10    134 KB   9.8%      │
-│  192.168.1.33  Raspberry Pi      │  …                                       │
-├──────────────────────────────────────────────────────────────────────────────┤
-│  📦 Live Packet Log                                                          │
-│  12:34:01  DNS   192.168.1.22:51203  →  8.8.8.8:53      Q: api.spotify.com │
-│  12:34:01  TLS   192.168.1.22:49801  →  104.18.x.x:443  HTTPS (encrypted)  │
-│  12:34:02  DNS   192.168.1.10:54321  →  8.8.8.8:53      Q: samsung.com     │
-├──────────────────────────────────────────────────────────────────────────────┤
-│  Total: 4,821 pkts │ 3.4 MB │ BW: 48.2 KB/s │  Ctrl+C to stop & restore   │
-└──────────────────────────────────────────────────────────────────────────────┘
-```
-
 ---
 
 ## Features
@@ -59,11 +39,9 @@ traffic in a live, colour-coded terminal dashboard.
 ## Installation
 
 ```bash
-# Clone
 git clone https://github.com/yourhandle/routereye
 cd routereye
 
-# Or in a venv
 python3 -m venv .venv && source .venv/bin/activate
 pip install -r requirements.txt
 ```
